@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 1 problems · 0 labs · 1 math · 1 intuition
+**4** solved · 2 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-12-17 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-15 | [solution](problems/0002-transpose-of-a-matrix) |
 
 ## Math
