@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:14:06.966Z",
+  "generated_at": "2026-12-22T16:09:19.046Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -291,7 +291,7 @@
       "url": "https://www.deep-ml.com/problems/112",
       "path": "problems/0112-min-max-scaling-of-feature-values",
       "first_solved_at": "2026-12-20T07:14:06.292Z",
-      "last_pushed_at": "2026-12-20T07:14:06.292Z",
+      "last_pushed_at": "2026-12-22T16:09:18.979Z",
       "language": "python",
       "lines": 23
     }
